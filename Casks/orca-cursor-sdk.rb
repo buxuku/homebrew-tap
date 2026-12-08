@@ -1,6 +1,6 @@
 cask "orca-cursor-sdk" do
-  version "1.4.295"
-  sha256 "b1b912114c1da72d473099aa1aec60cd1c1e2db0d8d461b3198c74a939ca4916"
+  version "1.4.299"
+  sha256 "284965c8a2fae14ba2d9b1481b9752528152f780e84b734aea5220994229372f"
 
   url "https://github.com/buxuku/orca-cursor-sdk/releases/download/v#{version}/orca-cursor-sdk-macos-arm64.dmg"
   name "Orca (Cursor SDK)"
