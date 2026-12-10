@@ -1,13 +1,13 @@
 cask "smartsub" do
-  version "3.12.2"
+  version "3.13.0"
 
   on_intel do
-    sha256 "884ca26169f8030d2e6a02c91e5c9ca0827a533b3c132aa0b54b51b005fa0042"
+    sha256 "bfb2dd528d6b2ccf6896b122b4dcd86c14d3975f66b258e6f358e6b17fa10955"
     url "https://github.com/buxuku/SmartSub/releases/download/v#{version}/SmartSub_Mac_#{version}_x64.dmg"
   end
 
   on_arm do
-    sha256 "949380cae8dccef059056401a67ba830459304c92ba85f86fd234f9c979ded4f"
+    sha256 "fe7d05f4f5c546514ad24473f5952cc2d893455fd8401d2cf53885b2db339422"
     url "https://github.com/buxuku/SmartSub/releases/download/v#{version}/SmartSub_Mac_#{version}_arm64.dmg"
   end
 
